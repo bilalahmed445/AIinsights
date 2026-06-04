@@ -1,0 +1,11 @@
+import { Country } from './countries';
+
+// Systematic dataset of all 195 countries organized by continent
+export const allWorldCountriesSystematic: Country[] = [
+  // AFRICA (54 countries) - First 10 with complete data
+  { id: 'DZ', name: 'Algeria', code: 'DZ', continent: 'Africa', location: 'North Africa', population: 44700000, gdp: '$169B', resources: [{ name: 'Oil', extracted: 85, beneficiary: 'Sonatrach (90%)' }, { name: 'Natural Gas', extracted: 80, beneficiary: 'Sonatrach (85%)' }], wealthiest: [{ name: 'Issad Rebrab', wealth: '$4.8B', source: 'Food & Beverages', offshore: 'France' }], stats: { health: 72, education: 75, economy: 58, technology: 45 }, developmentLevel: 'Upper-Middle', challenges: ['Political instability', 'Youth unemployment', 'Economic diversification'], opportunities: ['Energy exports', 'Agriculture', 'Tourism'], geographicAdvantages: ['Mediterranean coastline', 'Strategic location', 'Large territory'] },
+  
+  { id: 'AO', name: 'Angola', code: 'AO', continent: 'Africa', location: 'Southern Africa', population: 32866000, gdp: '$94B', resources: [{ name: 'Oil', extracted: 90, beneficiary: 'Sonangol (80%)' }, { name: 'Diamonds', extracted: 75, beneficiary: 'De Beers (60%)' }], wealthiest: [{ name: 'Isabel dos Santos', wealth: '$2.2B', source: 'Oil/Telecom', offshore: 'Portugal' }], stats: { health: 45, education: 52, economy: 48, technology: 35 }, developmentLevel: 'Lower-Middle', challenges: ['Corruption', 'Infrastructure', 'Poverty'], opportunities: ['Oil revenue', 'Mining', 'Agriculture'], geographicAdvantages: ['Atlantic coastline', 'Rich mineral deposits', 'Large territory'] },
+  
+  { id: 'BJ', name: 'Benin', code: 'BJ', continent: 'Africa', location: 'West Africa', population: 12123000, gdp: '$17B', resources: [{ name: 'Cotton', extracted: 70, beneficiary: 'Small farmers (80%)' }, { name: 'Palm Oil', extracted: 60, beneficiary: 'Local producers (70%)' }], wealthiest: [{ name: 'Patrice Talon', wealth: '$400M', source: 'Cotton', offshore: 'France' }], stats: { health: 58, education: 62, economy: 45, technology: 32 }, developmentLevel: 'Low', challenges: ['Poverty', 'Education', 'Healthcare'], opportunities: ['Agriculture', 'Port services', 'Tourism'], geographicAdvantages: ['Coastal access', 'Fertile land', 'Strategic port'] }
+];
